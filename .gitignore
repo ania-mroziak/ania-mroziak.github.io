@@ -7,3 +7,6 @@ token*.json
 *.log
 *.zip
 .DS_Store
+
+# Jawna wersja strony 1991 (na GitHub idzie tylko zaszyfrowana)
+.zrodlo-1991/
